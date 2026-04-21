@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Propuesta Comercial - Joans Jeans</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            light: '#4b7bec', // Un azul jean claro
+                            DEFAULT: '#3867d6', // Azul jean clásico
+                            dark: '#2d98da', // Variante oscura
+                            navy: '#0f172a'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .bg-pattern {
+            background-color: #0f172a;
+            background-image: radial-gradient(rgba(56, 103, 214, 0.2) 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+        .whatsapp-float {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #25d366;
+            color: #FFF;
+            border-radius: 50px;
+            text-align: center;
+            font-size: 16px;
+            box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+            z-index: 100;
+            display: flex;
+            align-items: center;
+            padding: 10px 20px;
+            gap: 10px;
+            text-decoration: none;
+            transition: transform 0.3s ease;
+        }
+        .whatsapp-float:hover {
+            transform: scale(1.05);
+            background-color: #128c7e;
+            color: white;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased selection:bg-brand selection:text-white">
+
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <div class="w-10 h-10 bg-brand rounded-full flex items-center justify-center text-white font-bold text-xl shadow-lg">
+                    J<span class="text-blue-200">J</span>
+                </div>
+                <span class="font-bold text-xl text-gray-900 tracking-tight">Joans Jeans</span>
+            </div>
+            <div class="hidden sm:block text-sm text-gray-500 font-medium">
+                Propuesta de Desarrollo Web <span class="mx-2 text-gray-300">|</span> 2026
+            </div>
+            <a href="#inversion" class="bg-brand text-white px-5 py-2 rounded-full font-medium hover:bg-blue-700 transition-colors shadow-md text-sm">
+                Ver Inversión
+            </a>
+        </div>
+    </header>
+
+    <section class="bg-pattern text-white py-20 relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-r from-brand-navy to-transparent opacity-90"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 flex flex-col md:flex-row items-center">
+            <div class="md:w-3/5 md:pr-12 text-center md:text-left">
+                <span class="text-brand-light font-semibold tracking-wider uppercase text-sm mb-4 block">Propuesta Comercial</span>
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight mb-6">
+                    El siguiente paso digital para <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-300 to-brand-light">Joans Jeans</span>
+                </h1>
+                <p class="text-lg md:text-xl text-gray-300 mb-8 max-w-2xl mx-auto md:mx-0 leading-relaxed">
+                    Hemos diseñado una solución tecnológica para que puedan vender sus productos 24/7, manteniendo el control total de su negocio, sus precios y sus clientes.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                    <a href="#solucion" class="bg-white text-brand-navy px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition-all shadow-lg text-center">
+                        Conocer la solución
+                    </a>
+                </div>
+            </div>
+            <div class="md:w-2/5 mt-12 md:mt-0 hidden md:block relative">
+                <!-- Imagen decorativa abstracta -->
+                <div class="relative w-full aspect-square max-w-md mx-auto">
+                    <div class="absolute inset-0 bg-brand rounded-full mix-blend-multiply filter blur-3xl opacity-50 animate-pulse"></div>
+                    <div class="absolute inset-4 bg-brand-light rounded-full mix-blend-multiply filter blur-2xl opacity-30"></div>
+                    <img src="https://images.unsplash.com/photo-1576995853123-5a10305d93c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=800&q=80" alt="Jeans E-commerce" class="relative object-cover w-full h-full rounded-2xl shadow-2xl transform rotate-3 hover:rotate-0 transition-transform duration-500 border-4 border-white/10">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="solucion" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Ustedes tienen el control total</h2>
+                <p class="text-gray-600 text-lg">Ambas propuestas incluyen un Panel de Administración intuitivo (CMS) diseñado para que su equipo pueda gestionar la tienda sin depender de terceros.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="bg-gray-50 rounded-2xl p-8 border border-gray-100 hover:shadow-xl transition-shadow duration-300">
+                    <div class="w-14 h-14 bg-blue-100 rounded-xl flex items-center justify-center text-brand text-2xl mb-6">
+                        <i class="fas fa-tags"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Gestión de Productos</h3>
+                    <p class="text-gray-600">Suban fotos, cambien descripciones, ajusten precios y oculten productos agotados en tiempo real con solo un par de clics.</p>
+                </div>
+                <!-- Feature 2 -->
+                <div class="bg-gray-50 rounded-2xl p-8 border border-gray-100 hover:shadow-xl transition-shadow duration-300">
+                    <div class="w-14 h-14 bg-blue-100 rounded-xl flex items-center justify-center text-brand text-2xl mb-6">
+                        <i class="fas fa-truck-fast"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Control de Envíos</h3>
+                    <p class="text-gray-600">Configuren tarifas de envío por ciudad, ofrezcan envío gratis a partir de cierto monto y gestionen los tiempos de entrega.</p>
+                </div>
+                <!-- Feature 3 -->
+                <div class="bg-gray-50 rounded-2xl p-8 border border-gray-100 hover:shadow-xl transition-shadow duration-300">
+                    <div class="w-14 h-14 bg-blue-100 rounded-xl flex items-center justify-center text-brand text-2xl mb-6">
+                        <i class="fas fa-mobile-screen"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Diseño Adaptable</h3>
+                    <p class="text-gray-600">Su tienda se verá perfecta tanto en computadoras de escritorio como en celulares, donde hoy en día ocurre el 80% de las compras.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="inversion" class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-brand font-semibold uppercase tracking-wider text-sm">Inversión</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mt-2 mb-4">Elige el camino ideal para tu marca</h2>
+                <p class="text-gray-600 text-lg">Dos opciones adaptadas a tus necesidades comerciales actuales y proyección de crecimiento.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-5xl mx-auto items-stretch">
+                
+                <!-- Opción 1: Catálogo + WhatsApp -->
+                <div class="bg-white rounded-3xl p-8 sm:p-10 border border-gray-200 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col relative">
+                    <div class="mb-8">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">Catálogo + WhatsApp</h3>
+                        <p class="text-gray-500 min-h-[48px]">Ideal para una atención personalizada y cierre de ventas directo.</p>
+                        <div class="mt-6 flex items-baseline text-5xl font-extrabold text-gray-900">
+                            <span class="text-3xl font-medium text-gray-500 mr-1">$</span>
+                            3.000.000
+                            <span class="text-lg font-medium text-gray-500 ml-2">COP</span>
+                        </div>
+                    </div>
+                    
+                    <ul class="space-y-4 mb-8 flex-1">
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-3 flex-shrink-0"></i>
+                            <span class="text-gray-700">Diseño web personalizado (Colores, logo y esencia de Joans Jeans).</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-3 flex-shrink-0"></i>
+                            <span class="text-gray-700">Catálogo interactivo con filtros y categorías.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-3 flex-shrink-0"></i>
+                            <span class="text-gray-700">Carrito de compras integrado.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-3 flex-shrink-0"></i>
+                            <span class="text-gray-700 font-semibold">Finalización de compra vía WhatsApp.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-3 flex-shrink-0"></i>
+                            <span class="text-gray-700">Panel administrativo para subir productos, inventario y cambiar precios.</span>
+                        </li>
+                        <li class="flex items-start border-t border-gray-100 pt-4 mt-4">
+                            <i class="fas fa-gift text-brand mt-1 mr-3 flex-shrink-0"></i>
+                            <span class="text-gray-700 font-medium">Dominio y Hosting incluido (1er año).</span>
+                        </li>
+                    </ul>
+                    
+                    <button onclick="document.getElementById('contacto').scrollIntoView()" class="w-full bg-gray-100 text-gray-900 font-semibold py-4 rounded-xl border border-gray-200 hover:bg-gray-200 transition-colors">
+                        Seleccionar esta opción
+                    </button>
+                </div>
+
+                <!-- Opción 2: E-commerce Full -->
+                <div class="bg-brand-navy rounded-3xl p-8 sm:p-10 border-2 border-brand shadow-2xl hover:shadow-brand/20 transition-all duration-300 flex flex-col relative transform lg:-translate-y-4">
+                    <div class="absolute top-0 right-8 transform -translate-y-1/2">
+                        <span class="bg-gradient-to-r from-brand to-brand-light text-white text-xs font-bold uppercase tracking-widest py-1 px-3 rounded-full shadow-lg">
+                            Recomendada
+                        </span>
+                    </div>
+                    
+                    <div class="mb-8">
+                        <h3 class="text-2xl font-bold text-white mb-2">E-commerce Completo</h3>
+                        <p class="text-gray-400 min-h-[48px]">La solución total para automatizar ventas y escalar a nivel nacional.</p>
+                        <div class="mt-6 flex items-baseline text-5xl font-extrabold text-white">
+                            <span class="text-3xl font-medium text-gray-400 mr-1">$</span>
+                            4.000.000
+                            <span class="text-lg font-medium text-gray-400 ml-2">COP</span>
+                        </div>
+                    </div>
+                    
+                    <ul class="space-y-4 mb-8 flex-1">
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-brand-light mt-1 mr-3 flex-shrink-0"></i>
+                            <span class="text-gray-300"><strong class="text-white">Todo lo incluido en la Opción 1</strong>, más:</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-brand-light mt-1 mr-3 flex-shrink-0"></i>
+                            <span class="text-gray-300">Sistema de registro e inicio de sesión de clientes (Email/Contraseña).</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-brand-light mt-1 mr-3 flex-shrink-0"></i>
+                            <span class="text-gray-300">Historial de pedidos para clientes en su perfil.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-brand-light mt-1 mr-3 flex-shrink-0"></i>
+                            <span class="text-gray-300">recibe pagos con tarjeta de crédito, PSE, Nequi, Daviplata directamente en la web.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-brand-light mt-1 mr-3 flex-shrink-0"></i>
+                            <span class="text-gray-300">Correos electrónicos automáticos (Confirmación de orden, envío en camino, etc).</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-brand-light mt-1 mr-3 flex-shrink-0"></i>
+                            <span class="text-gray-300">Cálculo de envíos automatizado al finalizar la compra.</span>
+                        </li>
+                        <li class="flex items-start border-t border-white/10 pt-4 mt-4">
+                            <i class="fas fa-gift text-brand-light mt-1 mr-3 flex-shrink-0"></i>
+                            <span class="text-white font-medium">Dominio y Hosting incluido (1er año).</span>
+                        </li>
+                    </ul>
+                    
+                    <button onclick="document.getElementById('contacto').scrollIntoView()" class="w-full bg-brand hover:bg-brand-light text-white font-bold py-4 rounded-xl shadow-lg transition-colors">
+                        Seleccionar E-commerce Full
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="mantenimiento" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-blue-50 rounded-3xl p-8 md:p-12 flex flex-col md:flex-row items-center gap-8 border border-blue-100">
+                <div class="md:w-2/3">
+                    <span class="text-brand font-bold uppercase tracking-widest text-xs mb-2 block">Continuidad y Crecimiento</span>
+                    <h2 class="text-3xl font-bold text-gray-900 mb-4">Mantenimiento y Soporte Mensual</h2>
+                    <p class="text-gray-600 text-lg mb-6 leading-relaxed">
+                        Para asegurar que su tienda funcione perfectamente y se mantenga actualizada frente a cambios tecnológicos, ofrecemos un plan de acompañamiento integral que incluye:
+                    </p>
+                    <ul class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-gray-700">
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-headset text-brand"></i> Soporte técnico prioritario.
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-tools text-brand"></i> Ajustes menores y cambios de diseño.
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-shield-halved text-brand"></i> Actualizaciones de seguridad.
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-cloud-arrow-up text-brand"></i> Respaldos mensuales de su información.
+                        </li>
+                    </ul>
+                </div>
+                <div class="md:w-1/3 bg-white p-8 rounded-2xl shadow-sm border border-blue-100 text-center">
+                    <p class="text-sm text-gray-500 uppercase font-semibold mb-1">Inversión Mensual</p>
+                    <div class="text-4xl font-extrabold text-brand mb-2">$500.000 <span class="text-sm font-medium text-gray-400">COP</span></div>
+                    <p class="text-xs text-gray-400">Cubre soporte técnico y optimización continua.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="py-20 bg-white border-t border-gray-100">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl font-bold text-gray-900 mb-6">¿Cómo avanzamos?</h2>
+            <div class="flex flex-col md:flex-row justify-center items-center gap-8 mb-12">
+                <div class="flex flex-col items-center max-w-xs">
+                    <div class="w-12 h-12 rounded-full bg-brand text-white flex items-center justify-center font-bold text-xl mb-4">1</div>
+                    <h4 class="font-bold text-gray-900 mb-2">Aprobación</h4>
+                    <p class="text-sm text-gray-500">Nos confirmas la opción elegida vía WhatsApp.</p>
+                </div>
+                <div class="hidden md:block w-16 h-0.5 bg-gray-200"></div>
+                <div class="flex flex-col items-center max-w-xs">
+                    <div class="w-12 h-12 rounded-full bg-brand text-white flex items-center justify-center font-bold text-xl mb-4">2</div>
+                    <h4 class="font-bold text-gray-900 mb-2">Diseño y Desarrollo</h4>
+                    <p class="text-sm text-gray-500">Comenzamos a construir tu tienda.</p>
+                </div>
+                <div class="hidden md:block w-16 h-0.5 bg-gray-200"></div>
+                <div class="flex flex-col items-center max-w-xs">
+                    <div class="w-12 h-12 rounded-full bg-brand text-white flex items-center justify-center font-bold text-xl mb-4">3</div>
+                    <h4 class="font-bold text-gray-900 mb-2">Lanzamiento</h4>
+                    <p class="text-sm text-gray-500">Capacitamos a tu equipo y salimos en vivo a vender.</p>
+                </div>
+            </div>
+
+            <div class="bg-gray-50 p-8 rounded-2xl border border-gray-200 inline-block text-left w-full max-w-2xl">
+                <h3 class="text-xl font-bold text-gray-900 mb-4 text-center">¿Lista para transformar Joans Jeans?</h3>
+                <p class="text-gray-600 text-center">Escríbeme para agendar una breve reunión, resolver dudas y dar inicio al proyecto.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-brand-navy py-12 border-t border-white/10 relative z-[110]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-8">
+                <div>
+                    <div class="flex items-center gap-2 mb-4">
+                        <span class="font-bold text-2xl text-white tracking-tight">Joans Jeans</span>
+                    </div>
+                    <p class="text-brand-light font-semibold text-lg">
+                        Tiempo de entrega: 30 días.
+                    </p>
+                </div>
+                <div class="max-w-md">
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        <span class="text-gray-300 font-medium block mb-1">Documento confidencial</span>
+                        Los precios presentados en esta propuesta tienen una vigencia de 15 días a partir de la fecha de entrega.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/573164856744?text=¿Tienes alguna duda?" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+        <span>¿Tienes alguna duda?</span>
+    </a>
+
+</body>
+</html>
